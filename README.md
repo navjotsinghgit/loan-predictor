@@ -119,9 +119,9 @@ Credit-Risk-Prediction/
 │
 ├── Risk_modelling.ipynb
 ├── README.md
-├── requirements.txt
+├── random_forest_model.pkl
 ├── encoder.joblib
-└── dataset/
+└── german_credit_data.csv
 ```
 
 ---
