@@ -120,7 +120,7 @@ Credit-Risk-Prediction/
 ├── Risk_modelling.ipynb
 ├── README.md
 ├── random_forest_model.pkl
-├── encoder.joblib
+├── target_encoder.joblib
 └── german_credit_data.csv
 ```
 
